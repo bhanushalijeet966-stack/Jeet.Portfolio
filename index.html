@@ -1,21 +1,30 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeet Bhanushali | Portfolio</title>
+    <meta name="description" content="Jeet Bhanushali is an Artificial Intelligence and Data Science student exploring programming, web development and practical technology projects.">
+    <meta name="theme-color" content="#080d18">
+    <meta property="og:title" content="Jeet Bhanushali | Portfolio">
+    <meta property="og:description" content="Student portfolio — Artificial Intelligence, Data Science and Web Development.">
+    <meta property="og:type" content="website">
+    <title>Jeet Bhanushali | AI &amp; Data Science Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar">
-            <h2 class="logo">Jeet<span>.</span></h2>
-
-            <ul class="nav-links">
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="Jeet, home">Jeet<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
@@ -26,234 +35,149 @@
         </nav>
     </header>
 
-
-    <!-- HOME SECTION -->
-    <section id="home" class="hero reveal">
-
-        <div class="hero-content">
-            <p class="intro">HELLO, I'M</p>
-
-            <h1>Jeet Punit Bhanushali</h1>
-
-            <h2>B.Voc Student | Artificial Intelligence & Data Science</h2>
-
-            <p>
-                An aspiring technology enthusiast interested in Artificial
-                Intelligence, Data Science and Web Development.
-                Currently learning, exploring and building my technical skills.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="btn">Explore My Work</a>
-
-                <a href="assets/Jeet_Bhanushali_Resume.pdf"
-                   class="btn secondary-btn"
-                   download>
-                    Download Resume
-                </a>
-            </div>
-
-            <div class="social-links">
-                <a href="https://github.com/YOUR_USERNAME" target="_blank">GitHub</a>
-                <a href="https://www.linkedin.com/in/YOUR_USERNAME/" target="_blank">LinkedIn</a>
-                <a href="mailto:YOUR_EMAIL@gmail.com">Email</a>
-            </div>
-        </div>
-
-        <div class="hero-image">
-            <img src="assets/Profile.jpg.jpeg"
-                 alt="Jeet Bhanushali">
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="about reveal">
-
-        <h2 class="section-title">About Me</h2>
-
-        <p>
-            I am a B.Voc Artificial Intelligence and Data Science student
-            at Shah & Anchor Kutchhi Engineering College.
-            I am interested in technology, programming and understanding
-            how intelligent systems work.
-        </p>
-
-        <p>
-            I am currently building my foundation in programming and
-            web development through academic learning and practical projects.
-            My goal is to gain industry experience, improve my skills
-            and grow as a technology professional.
-        </p>
-
-    </section>
-
-
-    <!-- EDUCATION SECTION -->
-    <section id="education" class="education reveal">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="education-container">
-
-            <div class="education-card">
-                <h3>B.Voc – Artificial Intelligence & Data Science</h3>
-                <h4>Shah & Anchor Kutchhi Engineering College</h4>
-                <p>2026 – Present</p>
-                <p>Currently pursuing undergraduate studies.</p>
-            </div>
-
-            <div class="education-card">
-                <h3>Higher Secondary Certificate (HSC)</h3>
-                <h4>Maharashtra State Board</h4>
-                <p>2026</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="skills reveal">
-
-        <h2 class="section-title">Technical Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <h3>C Programming</h3>
-                <p>Academic Fundamentals</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>C++</h3>
-                <p>Currently Learning</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>HTML</h3>
-                <p>Beginner</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>CSS</h3>
-                <p>Beginner</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>JavaScript</h3>
-                <p>Currently Learning</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Tools</h3>
-                <p>VS Code, GitHub (Learning)</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="projects reveal">
-
-        <h2 class="section-title">My Projects</h2>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-                <h3>Personal Portfolio Website</h3>
-                <p>
-                    A personal website created to showcase my profile,
-                    education, technical skills and academic projects.
+    <main id="main">
+        <section id="home" class="hero section-shell">
+            <div class="hero-content reveal">
+                <p class="eyebrow"><span class="status-dot"></span> STUDENT · BUILDER · CURIOUS MIND</p>
+                <p class="intro">HELLO, I'M</p>
+                <h1>Jeet Punit<br><span>Bhanushali.</span></h1>
+                <h2>Artificial Intelligence &amp; Data Science Student</h2>
+                <p class="hero-description">
+                    I’m learning how technology works by building, experimenting and turning ideas into practical projects.
+                    Currently exploring programming, web development and the foundations of AI and data science.
                 </p>
-                <div class="project-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Explore my work <span aria-hidden="true">↗</span></a>
+                    <a href="assets/Jeet_Bhanushali_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="social-links" aria-label="Social links">
+                    <a href="https://github.com/bhanushalijeet966-stack" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/jeet-bhanushali-64719b414/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a href="mailto:jeet.bhanushali.work01@gmail.com">Email <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
+            <div class="hero-visual reveal">
+                <div class="image-glow"></div>
+                <div class="image-frame">
+                    <img src="assets/Profile.jpg.jpeg" alt="Portrait of Jeet Bhanushali" fetchpriority="high">
+                </div>
+                <div class="floating-note"><span class="note-icon">✦</span><span>Always learning<br><strong>One project at a time</strong></span></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
 
-            <div class="project-card">
-                <h3>Student Grade Calculator</h3>
-                <p>
-                    A C programming case study that demonstrates
-                    student grade calculation using an if-else ladder.
-                </p>
-                <div class="project-tags">
-                    <span>C Programming</span>
-                    <span>Conditional Statements</span>
+        <section id="about" class="content-section section-shell">
+            <div class="section-heading reveal">
+                <p class="eyebrow">A LITTLE INTRODUCTION</p>
+                <h2>About <span>me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-copy reveal">
+                    <p class="lead">I’m a student who enjoys understanding how things work — especially when technology is involved.</p>
+                    <p>I’m pursuing B.Voc in Artificial Intelligence and Data Science at Shah &amp; Anchor Kutchhi Engineering College. Alongside my coursework, I’m building a foundation in programming and web development through hands-on practice.</p>
+                    <p>I believe consistent learning and small, practical projects are the best way to grow. I’m currently focused on strengthening my fundamentals and documenting what I build along the way.</p>
+                </div>
+                <div class="about-facts reveal">
+                    <div class="fact-card"><span class="fact-number">01</span><div><h3>Currently learning</h3><p>C, C++, JavaScript and web development</p></div></div>
+                    <div class="fact-card"><span class="fact-number">02</span><div><h3>Interested in</h3><p>AI, data science and building useful technology</p></div></div>
+                    <div class="fact-card"><span class="fact-number">03</span><div><h3>My approach</h3><p>Learn the fundamentals, practise and keep improving</p></div></div>
                 </div>
             </div>
+        </section>
 
-            <div class="project-card">
-                <h3>Academic Presentations</h3>
-                <p>
-                    Technical presentations prepared as part of
-                    academic coursework on computer hardware,
-                    operating systems and Artificial Intelligence.
-                </p>
-                <div class="project-tags">
-                    <span>Research</span>
-                    <span>Presentation</span>
-                    <span>Technology</span>
+        <section id="education" class="content-section section-shell">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY LEARNING JOURNEY</p>
+                <h2>Education<span>.</span></h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-card reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-top"><span class="timeline-date">2026 — Present</span><span class="tag">Undergraduate</span></div>
+                    <h3>B.Voc — Artificial Intelligence &amp; Data Science</h3>
+                    <p class="institution">Shah &amp; Anchor Kutchhi Engineering College</p>
+                    <p>Building foundations in programming, mathematics and AI &amp; Data Science concepts.</p>
+                </article>
+                <article class="timeline-card reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-top"><span class="timeline-date">2026</span><span class="tag">Completed</span></div>
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+                    <p class="institution">Maharashtra State Board</p>
+                    <p>Completed higher secondary education with a focus on science.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="content-section section-shell">
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT I'M WORKING WITH</p>
+                <h2>Technical <span>skills</span></h2>
+                <p class="section-intro">A snapshot of the tools and technologies I’m currently learning and practising.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card reveal"><span class="skill-icon">C</span><h3>C Programming</h3><p>Academic fundamentals</p><span class="skill-level"><i style="--level: 35%"></i></span></article>
+                <article class="skill-card reveal"><span class="skill-icon">C++</span><h3>C++</h3><p>Currently learning</p><span class="skill-level"><i style="--level: 30%"></i></span></article>
+                <article class="skill-card reveal"><span class="skill-icon">HTML</span><h3>HTML</h3><p>Beginner · Practising</p><span class="skill-level"><i style="--level: 55%"></i></span></article>
+                <article class="skill-card reveal"><span class="skill-icon">CSS</span><h3>CSS</h3><p>Beginner · Practising</p><span class="skill-level"><i style="--level: 45%"></i></span></article>
+                <article class="skill-card reveal"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Currently learning</p><span class="skill-level"><i style="--level: 25%"></i></span></article>
+                <article class="skill-card reveal"><span class="skill-icon">⌘</span><h3>Developer tools</h3><p>VS Code · GitHub</p><span class="skill-level"><i style="--level: 40%"></i></span></article>
+            </div>
+            <p class="skills-note">Skill indicators represent my current learning stage, not formal proficiency ratings.</p>
+        </section>
+
+        <section id="projects" class="content-section section-shell">
+            <div class="section-heading reveal">
+                <p class="eyebrow">LEARNING BY BUILDING</p>
+                <h2>Selected <span>projects</span></h2>
+                <p class="section-intro">A few practical and academic pieces from my learning journey.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-top"><span class="project-index">01 / WEB</span><span class="project-arrow">↗</span></div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive personal website to introduce myself and showcase my education, skills and work.</p>
+                    <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/bhanushalijeet966-stack/Jeet.Portfolio" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-top"><span class="project-index">02 / C</span><span class="project-arrow">↗</span></div>
+                    <h3>Student Grade Calculator</h3>
+                    <p>An academic C programming case study demonstrating grade calculation using an if-else ladder.</p>
+                    <div class="project-tags"><span>C Programming</span><span>Conditionals</span></div>
+                    <span class="project-status">Academic case study</span>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-top"><span class="project-index">03 / ACADEMIC</span><span class="project-arrow">↗</span></div>
+                    <h3>Technical Presentations</h3>
+                    <p>Coursework presentations exploring computer hardware, operating systems and AI concepts.</p>
+                    <div class="project-tags"><span>Research</span><span>Communication</span><span>Technology</span></div>
+                    <span class="project-status">Coursework</span>
+                </article>
+            </div>
+            <div class="github-cta reveal"><p>More work will be added as I build and learn.</p><a href="https://github.com/bhanushalijeet966-stack" target="_blank" rel="noopener noreferrer" class="text-link">Explore my GitHub profile ↗</a></div>
+        </section>
+
+        <section id="contact" class="contact-section section-shell">
+            <div class="contact-card reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have an idea or<br><span>an opportunity?</span></h2>
+                <p>I’m open to learning, collaborating on beginner-friendly projects and connecting with people in technology.</p>
+                <a class="btn" href="mailto:jeet.bhanushali.work01@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+                <div class="contact-meta">
+                    <a href="mailto:jeet.bhanushali.work01@gmail.com">jeet.bhanushali.work01@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/jeet-bhanushali-64719b414/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/bhanushalijeet966-stack" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 </div>
             </div>
+        </section>
+    </main>
 
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="contact reveal">
-
-        <h2 class="section-title">Get In Touch</h2>
-
-        <p>
-            I am interested in learning opportunities, internships
-            and connecting with people from the technology field.
-        </p>
-
-        <div class="contact-details">
-            <p>
-                Email:
-                <a href="mailto:jeet.bhanushali.work01@gmail.com">
-                    jeet.bhanushali.work01@gmail.com
-                </a>
-            </p>
-
-            <p>
-                LinkedIn:
-                <a href="https://www.linkedin.com/in/jeet-bhanushali-64719b414/"
-                   target="_blank">
-                    Connect with me
-                </a>
-            </p>
-
-            <p>
-                GitHub:
-                <a href="https://github.com/bhanushalijeet966-stack"
-                   target="_blank">
-                    View my GitHub
-                </a>
-            </p>
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Jeet Bhanushali. All Rights Reserved.</p>
-        <p>Designed and developed by Jeet.</p>
+    <footer class="site-footer">
+        <p>© <span id="current-year">2026</span> Jeet Bhanushali</p>
+        <p>Designed and built with curiosity.</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
     </footer>
-
-
-    <script src="script.js"></script>
-
 </body>
 </html>
